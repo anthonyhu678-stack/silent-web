@@ -1,0 +1,13 @@
+{
+  "name": "silent-web",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@tomphttp/bare-server-node": "^2.0.4",
+    "@titaniumnetwork-dev/ultraviolet": "^3.2.7",
+    "express": "^4.19.2"
+  }
+}
